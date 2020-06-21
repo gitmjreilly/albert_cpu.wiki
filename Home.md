@@ -7,3 +7,4 @@ The CPU has the following characteristics
 4. Supports a single interrupt
 5. Microcode architecture
 
+Serial Port Details can be found here.
