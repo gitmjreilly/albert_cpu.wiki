@@ -8,3 +8,4 @@ The CPU has the following characteristics
 5. Microcode architecture
 
 Serial Port Details can be found here.
+[Serial Port Details](https://github.com/gitmjreilly/albert_cpu/wiki/Serial-Port-Details-(h-w-and-sim))
